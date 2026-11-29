@@ -51,6 +51,9 @@ main{max-width:1180px;margin:0 auto;padding:8px 20px 64px}
 .empty{color:var(--mut);padding:40px 0}
 footer{max-width:1180px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-size:12px}
 details.more summary{cursor:pointer;color:var(--mut);margin:18px 0}
+.rules{display:flex;flex-wrap:wrap;gap:8px;margin:-4px 0 16px}
+.rules span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--sup1);border:1px solid var(--ln);color:var(--mut)}
+.rules b{color:var(--tx)}
 </style>
 </head>
 <body>
@@ -70,7 +73,7 @@ details.more summary{cursor:pointer;color:var(--mut);margin:18px 0}
   </div>
   <div id="lista"><p class="empty">Carregando…</p></div>
 </main>
-<footer>As pistas abrem à meia-noite UTC e ficam abertas até a segunda-feira seguinte. O placar, os fantasmas e o prêmio do top 10 ficam dentro do jogo, na aba <b>Desafio da semana</b>. Este calendário é assinado e só o jogo decide o que vale.</footer>
+<footer>As pistas abrem à meia-noite UTC e ficam abertas até a segunda-feira seguinte. O placar, os fantasmas e o prêmio do top 10 ficam dentro do jogo, na aba <b>Desafios</b>. Este calendário é assinado e só o jogo decide o que vale.</footer>
 <script>
 const DIAS = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'];
 function isoWeek(d) {
@@ -116,6 +119,7 @@ function render() {
     const sec = `<section class="week"><div class="week-head"><h2>${show(w.semana)}</h2>
       <span class="tag ${w.semana === cur ? '' : 'next'}">${w.semana === cur ? 'esta semana' : 'em breve'}</span>
       <span class="dates">${ini.toLocaleDateString('pt-BR', op)} – ${f.toLocaleDateString('pt-BR', op)}</span></div>
+      <div class="rules"><span><b>${w.voltas || 5}</b> voltas por bateria</span><span>vale a melhor volta</span><span>volta com saída de pista não conta</span><span><b>${w.gratis || 3}</b> baterias grátis por pista</span><span>extra <b>◎ ${w.preco || 500}</b></span></div>
       <div class="grid">${w.pistas.map((p, i) => card(p, i, w, now)).join('')}</div></section>`;
     return k === 0 ? sec : sec;
   });

@@ -1,9 +1,12 @@
 {
-    "gerado": 1795893590547,
+    "gerado": 1795957321461,
     "semanas": [
         {
             "semana": "2026W48",
             "inicio": "2026-11-23",
+            "voltas": 5,
+            "gratis": 3,
+            "preco": 500,
             "pistas": [
                 {
                     "id": "no-da-serra",
@@ -101,17 +104,19 @@
         {
             "semana": "2026W49",
             "inicio": "2026-11-30",
+            "voltas": 5,
+            "gratis": 3,
+            "preco": 500,
             "pistas": [
                 {
-                    "id": "ferradura",
-                    "nome": "Ferradura",
+                    "id": "grande-retangulo",
+                    "nome": "Grande Retângulo",
                     "autor": "Equipe Autorama",
-                    "svg": "pistas/ferradura.svg",
+                    "svg": "pistas/grande-retangulo.svg",
                     "trilho": 1,
-                    "comprimento": 51.599998474121097,
-                    "ia": 4.130000114440918,
+                    "comprimento": 129.5,
+                    "ia": 8.350000381469727,
                     "destaques": [
-                        "curva em C",
                         "inclinada"
                     ]
                 },
@@ -156,14 +161,16 @@
                     ]
                 },
                 {
-                    "id": "caracol-inclinado",
-                    "nome": "Caracol Inclinado",
+                    "id": "oval-cruzado",
+                    "nome": "Oval Cruzado",
                     "autor": "Equipe Autorama",
-                    "svg": "pistas/caracol-inclinado.svg",
+                    "svg": "pistas/oval-cruzado.svg",
                     "trilho": 1,
-                    "comprimento": 43.400001525878909,
-                    "ia": 3.2200000286102297,
+                    "comprimento": 93.19999694824219,
+                    "ia": 6.269999980926514,
                     "destaques": [
+                        "cruzamento",
+                        "curva em C",
                         "inclinada"
                     ]
                 },
@@ -198,6 +205,9 @@
         {
             "semana": "2026W50",
             "inicio": "2026-12-07",
+            "voltas": 5,
+            "gratis": 3,
+            "preco": 500,
             "pistas": [
                 {
                     "id": "retao-e-grampo",
@@ -213,13 +223,13 @@
                     ]
                 },
                 {
-                    "id": "grampo-do-lago",
-                    "nome": "Grampo do Lago",
+                    "id": "autodromo",
+                    "nome": "Autódromo",
                     "autor": "Equipe Autorama",
-                    "svg": "pistas/grampo-do-lago.svg",
+                    "svg": "pistas/autodromo.svg",
                     "trilho": 1,
-                    "comprimento": 39.599998474121097,
-                    "ia": 3.319999933242798,
+                    "comprimento": 173.39999389648438,
+                    "ia": 11.479999542236329,
                     "destaques": [
                         "inclinada"
                     ]
@@ -252,15 +262,14 @@
                     ]
                 },
                 {
-                    "id": "cotovelos",
-                    "nome": "Cotovelos",
+                    "id": "feijao-veloz",
+                    "nome": "Feijão Veloz",
                     "autor": "Equipe Autorama",
-                    "svg": "pistas/cotovelos.svg",
+                    "svg": "pistas/feijao-veloz.svg",
                     "trilho": 1,
-                    "comprimento": 49.0,
-                    "ia": 4.480000019073486,
+                    "comprimento": 99.4000015258789,
+                    "ia": 6.929999828338623,
                     "destaques": [
-                        "curva em C",
                         "inclinada"
                     ]
                 },
@@ -298,16 +307,20 @@
         {
             "semana": "2026W51",
             "inicio": "2026-12-14",
+            "voltas": 5,
+            "gratis": 3,
+            "preco": 500,
             "pistas": [
                 {
-                    "id": "ziguezague",
-                    "nome": "Ziguezague",
+                    "id": "reta-dos-ventos",
+                    "nome": "Reta dos Ventos",
                     "autor": "Equipe Autorama",
-                    "svg": "pistas/ziguezague.svg",
+                    "svg": "pistas/reta-dos-ventos.svg",
                     "trilho": 1,
-                    "comprimento": 53.5,
-                    "ia": 4.130000114440918,
+                    "comprimento": 101.19999694824219,
+                    "ia": 6.570000171661377,
                     "destaques": [
+                        "curva em C",
                         "inclinada"
                     ]
                 },
@@ -367,15 +380,16 @@
                     ]
                 },
                 {
-                    "id": "arena-noturna",
-                    "nome": "Arena Noturna",
+                    "id": "voo-do-retao",
+                    "nome": "Voo do Retão",
                     "autor": "Equipe Autorama",
-                    "svg": "pistas/arena-noturna.svg",
+                    "svg": "pistas/voo-do-retao.svg",
                     "trilho": 1,
-                    "comprimento": 76.0,
-                    "ia": 6.03000020980835,
+                    "comprimento": 136.3000030517578,
+                    "ia": 9.329999923706055,
                     "destaques": [
                         "salto",
+                        "curva em C",
                         "inclinada"
                     ]
                 },
