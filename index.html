@@ -83,7 +83,7 @@ function isoWeek(d) {
   return `${y}W${String(w).padStart(2, '0')}`;
 }
 const show = s => s.slice(0, 4) + '-' + s.slice(4);
-const fmt = v => v > 0 ? v.toFixed(2).replace('.', ',') + ' s' : '—';
+const fmt = v => v > 0 ? v.toFixed(3).replace('.', ',') + ' s' : '—';
 function falta(ms) {
   if (ms < 0) ms = 0;
   const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60;
@@ -119,7 +119,7 @@ function render() {
     const sec = `<section class="week"><div class="week-head"><h2>${show(w.semana)}</h2>
       <span class="tag ${w.semana === cur ? '' : 'next'}">${w.semana === cur ? 'esta semana' : 'em breve'}</span>
       <span class="dates">${ini.toLocaleDateString('pt-BR', op)} – ${f.toLocaleDateString('pt-BR', op)}</span></div>
-      <div class="rules"><span><b>${w.voltas || 5}</b> voltas por bateria</span><span>vale a melhor volta</span><span>volta com saída de pista não conta</span><span><b>${w.gratis || 3}</b> baterias grátis por pista</span><span>extra <b>◎ ${w.preco || 500}</b></span></div>
+      <div class="rules"><span><b>${w.voltas || 5}</b> voltas por bateria</span><span>vale a melhor volta</span><span>a volta da largada não conta</span><span>volta com saída de pista não conta</span><span><b>${w.gratis || 3}</b> baterias grátis por pista</span><span>extra <b>◎ ${w.preco || 500}</b></span></div>
       <div class="grid">${w.pistas.map((p, i) => card(p, i, w, now)).join('')}</div></section>`;
     return k === 0 ? sec : sec;
   });
