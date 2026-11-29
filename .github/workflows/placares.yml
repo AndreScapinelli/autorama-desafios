@@ -1,0 +1,38 @@
+# Lê os placares da Steam a cada 20 minutos e publica placares.json no site (ferramentas/placares.js).
+name: Placares
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: placares
+  cancel-in-progress: false
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Ler os placares
+        run: node ferramentas/placares.js
+        env:
+          STEAM_APP: '480'
+      - name: Publicar se mudou
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add placares.json
+          if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Placares"
+          git pull --rebase
+          git push
+          # O push com o token da Action não dispara o build do Pages sozinho.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

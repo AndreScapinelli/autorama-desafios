@@ -1,9 +1,10 @@
 {
-    "gerado": 1795957321461,
+    "gerado": 1795962138313,
     "semanas": [
         {
             "semana": "2026W48",
             "inicio": "2026-11-23",
+            "geral": "desafio-2026W48-geral",
             "voltas": 5,
             "gratis": 3,
             "preco": 500,
@@ -13,7 +14,9 @@
                     "nome": "Nó da Serra",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/no-da-serra.svg",
+                    "board": "desafio-2026W48-1-ae13fea6",
                     "trilho": 1,
+                    "minimo": 3002,
                     "comprimento": 65.5999984741211,
                     "ia": 5.25,
                     "destaques": [
@@ -25,7 +28,9 @@
                     "nome": "Montanha do Salto",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/montanha-do-salto.svg",
+                    "board": "desafio-2026W48-2-e43b07c5",
                     "trilho": 1,
+                    "minimo": 3522,
                     "comprimento": 78.5,
                     "ia": 6.75,
                     "destaques": [
@@ -38,7 +43,9 @@
                     "nome": "Triângulo do Funil",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/triangulo-do-funil.svg",
+                    "board": "desafio-2026W48-3-48292d45",
                     "trilho": 1,
+                    "minimo": 3280,
                     "comprimento": 73.19999694824219,
                     "ia": 5.230000019073486,
                     "destaques": [
@@ -51,7 +58,9 @@
                     "nome": "Looping do Esquadro",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/looping-do-esquadro.svg",
+                    "board": "desafio-2026W48-4-fd2079dc",
                     "trilho": 1,
+                    "minimo": 4094,
                     "comprimento": 90.9000015258789,
                     "ia": 6.670000076293945,
                     "destaques": [
@@ -64,7 +73,9 @@
                     "nome": "Caracol Cruzado",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/caracol-cruzado.svg",
+                    "board": "desafio-2026W48-5-251fcbe8",
                     "trilho": 1,
+                    "minimo": 4214,
                     "comprimento": 92.0,
                     "ia": 6.900000095367432,
                     "destaques": [
@@ -77,7 +88,9 @@
                     "nome": "Grampos do Porto",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/grampos-do-porto.svg",
+                    "board": "desafio-2026W48-6-9c3b536d",
                     "trilho": 1,
+                    "minimo": 2728,
                     "comprimento": 61.20000076293945,
                     "ia": 5.75,
                     "destaques": [
@@ -90,7 +103,9 @@
                     "nome": "Parede Torta",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/parede-torta.svg",
+                    "board": "desafio-2026W48-7-2ea47c57",
                     "trilho": 1,
+                    "minimo": 4073,
                     "comprimento": 90.4000015258789,
                     "ia": 6.980000019073486,
                     "destaques": [
@@ -104,6 +119,7 @@
         {
             "semana": "2026W49",
             "inicio": "2026-11-30",
+            "geral": "desafio-2026W49-geral",
             "voltas": 5,
             "gratis": 3,
             "preco": 500,
@@ -113,7 +129,9 @@
                     "nome": "Grande Retângulo",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/grande-retangulo.svg",
+                    "board": "desafio-2026W49-1-7d0d0353",
                     "trilho": 1,
+                    "minimo": 5853,
                     "comprimento": 129.5,
                     "ia": 8.350000381469727,
                     "destaques": [
@@ -125,7 +143,9 @@
                     "nome": "Troca em S",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/troca-em-s.svg",
+                    "board": "desafio-2026W49-2-6eac0f71",
                     "trilho": 1,
+                    "minimo": 3277,
                     "comprimento": 71.5999984741211,
                     "ia": 5.619999885559082,
                     "destaques": [
@@ -138,7 +158,9 @@
                     "nome": "Montanha-Russa",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/montanha-russa.svg",
+                    "board": "desafio-2026W49-3-6e075b02",
                     "trilho": 1,
+                    "minimo": 2874,
                     "comprimento": 62.79999923706055,
                     "ia": 4.179999828338623,
                     "destaques": [
@@ -151,7 +173,9 @@
                     "nome": "Tê do Salto",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/te-do-salto.svg",
+                    "board": "desafio-2026W49-4-80793fa3",
                     "trilho": 1,
+                    "minimo": 2996,
                     "comprimento": 65.4000015258789,
                     "ia": 5.099999904632568,
                     "destaques": [
@@ -165,7 +189,9 @@
                     "nome": "Oval Cruzado",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/oval-cruzado.svg",
+                    "board": "desafio-2026W49-5-7c4d6cb5",
                     "trilho": 1,
+                    "minimo": 4268,
                     "comprimento": 93.19999694824219,
                     "ia": 6.269999980926514,
                     "destaques": [
@@ -179,7 +205,9 @@
                     "nome": "Parafuso no Cotovelo",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/parafuso-no-cotovelo.svg",
+                    "board": "desafio-2026W49-6-9092944b",
                     "trilho": 1,
+                    "minimo": 4404,
                     "comprimento": 97.30000305175781,
                     "ia": 7.130000114440918,
                     "destaques": [
@@ -192,7 +220,9 @@
                     "nome": "Duplo Loop",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/duplo-loop.svg",
+                    "board": "desafio-2026W49-7-ba3a5002",
                     "trilho": 1,
+                    "minimo": 3612,
                     "comprimento": 80.30000305175781,
                     "ia": 5.119999885559082,
                     "destaques": [
@@ -205,6 +235,7 @@
         {
             "semana": "2026W50",
             "inicio": "2026-12-07",
+            "geral": "desafio-2026W50-geral",
             "voltas": 5,
             "gratis": 3,
             "preco": 500,
@@ -214,7 +245,9 @@
                     "nome": "Retão e Grampo",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/retao-e-grampo.svg",
+                    "board": "desafio-2026W50-1-323a5138",
                     "trilho": 1,
+                    "minimo": 2439,
                     "comprimento": 54.900001525878909,
                     "ia": 4.170000076293945,
                     "destaques": [
@@ -227,7 +260,9 @@
                     "nome": "Autódromo",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/autodromo.svg",
+                    "board": "desafio-2026W50-2-a2bf05d9",
                     "trilho": 1,
+                    "minimo": 7865,
                     "comprimento": 173.39999389648438,
                     "ia": 11.479999542236329,
                     "destaques": [
@@ -239,7 +274,9 @@
                     "nome": "Cruz do Sul",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/cruz-do-sul.svg",
+                    "board": "desafio-2026W50-3-14d80c59",
                     "trilho": 1,
+                    "minimo": 2727,
                     "comprimento": 59.599998474121097,
                     "ia": 4.480000019073486,
                     "destaques": [
@@ -252,7 +289,9 @@
                     "nome": "Loop da Ponte",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/loop-da-ponte.svg",
+                    "board": "desafio-2026W50-4-c7c809e3",
                     "trilho": 1,
+                    "minimo": 2352,
                     "comprimento": 52.79999923706055,
                     "ia": 3.9700000286102297,
                     "destaques": [
@@ -266,7 +305,9 @@
                     "nome": "Feijão Veloz",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/feijao-veloz.svg",
+                    "board": "desafio-2026W50-5-124440ac",
                     "trilho": 1,
+                    "minimo": 4550,
                     "comprimento": 99.4000015258789,
                     "ia": 6.929999828338623,
                     "destaques": [
@@ -278,7 +319,9 @@
                     "nome": "Muro e Salto",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/muro-e-salto.svg",
+                    "board": "desafio-2026W50-6-53b4aa86",
                     "trilho": 1,
+                    "minimo": 3296,
                     "comprimento": 71.80000305175781,
                     "ia": 5.849999904632568,
                     "destaques": [
@@ -293,7 +336,9 @@
                     "nome": "Abismo Cruzado",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/abismo-cruzado.svg",
+                    "board": "desafio-2026W50-7-e4088dd0",
                     "trilho": 1,
+                    "minimo": 2890,
                     "comprimento": 63.099998474121097,
                     "ia": 4.300000190734863,
                     "destaques": [
@@ -307,6 +352,7 @@
         {
             "semana": "2026W51",
             "inicio": "2026-12-14",
+            "geral": "desafio-2026W51-geral",
             "voltas": 5,
             "gratis": 3,
             "preco": 500,
@@ -316,7 +362,9 @@
                     "nome": "Reta dos Ventos",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/reta-dos-ventos.svg",
+                    "board": "desafio-2026W51-1-9b4746df",
                     "trilho": 1,
+                    "minimo": 4559,
                     "comprimento": 101.19999694824219,
                     "ia": 6.570000171661377,
                     "destaques": [
@@ -329,7 +377,9 @@
                     "nome": "Mirante da Marina",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/mirante-da-marina.svg",
+                    "board": "desafio-2026W51-2-7f063b2b",
                     "trilho": 1,
+                    "minimo": 2748,
                     "comprimento": 61.599998474121097,
                     "ia": 4.880000114440918,
                     "destaques": [
@@ -343,7 +393,9 @@
                     "nome": "Viaduto em Zigue",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/viaduto-em-zigue.svg",
+                    "board": "desafio-2026W51-3-961b21dc",
                     "trilho": 1,
+                    "minimo": 3474,
                     "comprimento": 75.9000015258789,
                     "ia": 5.820000171661377,
                     "destaques": [
@@ -357,7 +409,9 @@
                     "nome": "Funil em S",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/funil-em-s.svg",
+                    "board": "desafio-2026W51-4-90aee641",
                     "trilho": 1,
+                    "minimo": 3941,
                     "comprimento": 87.5999984741211,
                     "ia": 6.070000171661377,
                     "destaques": [
@@ -370,7 +424,9 @@
                     "nome": "Parafuso e Funil",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/parafuso-e-funil.svg",
+                    "board": "desafio-2026W51-5-dfeb88c9",
                     "trilho": 1,
+                    "minimo": 4666,
                     "comprimento": 102.9000015258789,
                     "ia": 7.21999979019165,
                     "destaques": [
@@ -384,7 +440,9 @@
                     "nome": "Voo do Retão",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/voo-do-retao.svg",
+                    "board": "desafio-2026W51-6-1c33bc42",
                     "trilho": 1,
+                    "minimo": 6237,
                     "comprimento": 136.3000030517578,
                     "ia": 9.329999923706055,
                     "destaques": [
@@ -398,7 +456,9 @@
                     "nome": "Grande Final",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/grande-final.svg",
+                    "board": "desafio-2026W51-7-79a53784",
                     "trilho": 1,
+                    "minimo": 3734,
                     "comprimento": 81.4000015258789,
                     "ia": 5.46999979019165,
                     "destaques": [

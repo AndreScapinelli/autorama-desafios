@@ -54,6 +54,22 @@ details.more summary{cursor:pointer;color:var(--mut);margin:18px 0}
 .rules{display:flex;flex-wrap:wrap;gap:8px;margin:-4px 0 16px}
 .rules span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--sup1);border:1px solid var(--ln);color:var(--mut)}
 .rules b{color:var(--tx)}
+.top{list-style:none;margin:10px 0 0;padding:8px 0 0;border-top:1px solid var(--ln);font-size:12px}
+.top li{display:flex;gap:6px;padding:1px 0}
+.top .p{width:18px;color:var(--mut);font-variant-numeric:tabular-nums}
+.top .n{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.top .t{font-variant-numeric:tabular-nums;color:var(--tx)}
+.top li:first-child .n,.top li:first-child .t{color:var(--acc);font-weight:700}
+.top .vazio{color:var(--mut)}
+.board{margin:16px 0 0;background:var(--sup1);border:1px solid var(--ln);border-radius:14px;padding:12px 16px}
+.board h3{margin:0 0 6px;font-size:15px}
+.board h3 small{color:var(--mut);font-weight:500;margin-left:8px}
+.board table{width:100%;border-collapse:collapse;font-size:13px}
+.board td{white-space:nowrap;padding:4px 6px;border-top:1px solid var(--ln);font-variant-numeric:tabular-nums}
+.board td.n{width:100%}
+.board tr:first-child td{border-top:0}
+.board tr:nth-child(-n+3) td.n{color:var(--acc);font-weight:700}
+.upd{color:var(--mut);font-size:12px;margin:6px 0 0}
 </style>
 </head>
 <body>
@@ -73,7 +89,7 @@ details.more summary{cursor:pointer;color:var(--mut);margin:18px 0}
   </div>
   <div id="lista"><p class="empty">Carregando…</p></div>
 </main>
-<footer>As pistas abrem à meia-noite UTC e ficam abertas até a segunda-feira seguinte. O placar, os fantasmas e o prêmio do top 10 ficam dentro do jogo, na aba <b>Desafios</b>. Este calendário é assinado e só o jogo decide o que vale.</footer>
+<footer>As pistas abrem à meia-noite UTC e ficam abertas até a segunda-feira seguinte. Os tempos aqui são lidos da Steam a cada 20 minutos; o placar ao vivo, os fantasmas e o prêmio do top 10 ficam dentro do jogo, na aba <b>Desafios</b>. Este calendário é assinado e só o jogo decide o que vale.</footer>
 <script>
 const DIAS = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'];
 function isoWeek(d) {
@@ -102,9 +118,31 @@ function card(p, i, w, now) {
       <div class="meta">por ${p.autor || 'Equipe Autorama'}</div>
       <div class="chips">${chips}</div>
       <div class="stats"><span><b>${p.comprimento.toFixed(0)}</b> células</span><span>IA <b>${fmt(p.ia)}</b></span><span><i class="lane" style="background:${p.trilho === 2 ? 'var(--blue)' : 'var(--red)'}"></i>trilho <b>${p.trilho}</b></span></div>
+      ${locked ? '' : topPista(w.semana, i)}
     </div></article>`;
 }
-let dados = null;
+let dados = null, pl = null;
+// Placares (placares.json, lido da Steam pela Action a cada 20 minutos): os 5 primeiros de cada pista e o geral.
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const nome = id => esc((pl && pl.nomes && pl.nomes[id] && pl.nomes[id].n) || '…' + id.slice(-4));
+const plSem = s => pl && pl.semanas && pl.semanas.find(x => x.semana === s);
+function topPista(s, i) {
+  const w = plSem(s), b = w && w.pistas[i];
+  if (!pl) return '';
+  if (!b || !b.linhas.length) return '<ul class="top"><li class="vazio">nenhum tempo ainda</li></ul>';
+  return `<ul class="top">${b.linhas.slice(0, 5).map(l => `<li><span class="p">${l.pos}</span><span class="n">${nome(l.id)}</span><span class="t">${fmt(l.ms / 1000)}</span></li>`).join('')}${b.total > 5 ? `<li class="vazio">+${b.total - 5} pilotos</li>` : ''}</ul>`;
+}
+function geral(s, titulo) {
+  const w = plSem(s), g = w && w.geral;
+  if (!g || !g.linhas.length) return '';
+  const linhas = g.linhas.map(l => `<tr><td>${l.pos}</td><td class="n">${nome(l.id)}</td><td>${l.pistas}/7</td><td>${fmt(l.media / 1000)}</td></tr>`).join('');
+  return `<div class="board"><h3>${titulo}<small>média das melhores voltas · quem corre mais pistas fica na frente</small></h3><table>${linhas}</table></div>`;
+}
+function atualizado() {
+  if (!pl || !pl.gerado) return '';
+  const m = Math.round((Date.now() - pl.gerado) / 6e4);
+  return `<p class="upd">Tempos lidos da Steam · mudaram pela última vez há ${m < 1 ? 'menos de 1 min' : m < 60 ? m + ' min' : Math.floor(m / 60) + ' h'}. Atualiza a cada 20 minutos.</p>`;
+}
 function render() {
   const now = new Date(), cur = isoWeek(now);
   const fim = dados.semanas.find(w => w.semana === cur);
@@ -120,12 +158,16 @@ function render() {
       <span class="tag ${w.semana === cur ? '' : 'next'}">${w.semana === cur ? 'esta semana' : 'em breve'}</span>
       <span class="dates">${ini.toLocaleDateString('pt-BR', op)} – ${f.toLocaleDateString('pt-BR', op)}</span></div>
       <div class="rules"><span><b>${w.voltas || 5}</b> voltas por bateria</span><span>vale a melhor volta</span><span>a volta da largada não conta</span><span>volta com saída de pista não conta</span><span><b>${w.gratis || 3}</b> baterias grátis por pista</span><span>extra <b>◎ ${w.preco || 500}</b></span></div>
-      <div class="grid">${w.pistas.map((p, i) => card(p, i, w, now)).join('')}</div></section>`;
+      <div class="grid">${w.pistas.map((p, i) => card(p, i, w, now)).join('')}</div>${w.semana === cur ? geral(w.semana, 'Placar geral') + atualizado() : ''}</section>`;
     return k === 0 ? sec : sec;
   });
-  document.getElementById('lista').innerHTML = html.length ? html[0] + (html.length > 1 ? `<details class="more" open><summary>Próximas semanas (${html.length - 1})</summary>${html.slice(1).join('')}</details>` : '')
-                                                          : '<p class="empty">Nenhum calendário publicado ainda.</p>';
+  const passada = dados.semanas.filter(w => w.semana < cur).pop();
+  const final = passada ? geral(passada.semana, `Resultado final · ${show(passada.semana)}`) : '';
+  document.getElementById('lista').innerHTML = (html.length ? html[0] + (html.length > 1 ? `<details class="more" open><summary>Próximas semanas (${html.length - 1})</summary>${html.slice(1).join('')}</details>` : '')
+                                                          : '<p class="empty">Nenhum calendário publicado ainda.</p>') + (final ? `<section class="week">${final}</section>` : '');
 }
+const lerPl = () => fetch('placares.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(d => { if (d) { pl = d; if (dados) render(); } }).catch(() => { });
+lerPl(); setInterval(lerPl, 5 * 60000);
 fetch('pagina.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw 0; return r.json(); })
   .then(d => { dados = d; render(); setInterval(() => { const c = document.getElementById('clock'); if (dados) render(); }, 30000); setInterval(() => {
     const cur = isoWeek(new Date()), w = dados.semanas.find(x => x.semana === cur);
