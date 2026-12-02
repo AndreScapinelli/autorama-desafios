@@ -1,5 +1,5 @@
 {
-    "gerado": 1795962138313,
+    "gerado": 1796172000595,
     "semanas": [
         {
             "semana": "2026W48",
@@ -32,7 +32,7 @@
                     "trilho": 1,
                     "minimo": 3522,
                     "comprimento": 78.5,
-                    "ia": 6.75,
+                    "ia": 6.400000095367432,
                     "destaques": [
                         "salto",
                         "inclinada"
@@ -158,7 +158,7 @@
                     "nome": "Montanha-Russa",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/montanha-russa.svg",
-                    "board": "desafio-2026W49-3-6e075b02",
+                    "board": "desafio-2026W49-3-6e075b02-z1",
                     "trilho": 1,
                     "minimo": 2874,
                     "comprimento": 62.79999923706055,
@@ -173,11 +173,11 @@
                     "nome": "Tê do Salto",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/te-do-salto.svg",
-                    "board": "desafio-2026W49-4-80793fa3",
+                    "board": "desafio-2026W49-4-80793fa3-z1",
                     "trilho": 1,
                     "minimo": 2996,
                     "comprimento": 65.4000015258789,
-                    "ia": 5.099999904632568,
+                    "ia": 5.070000171661377,
                     "destaques": [
                         "salto",
                         "cruzamento",
@@ -185,18 +185,17 @@
                     ]
                 },
                 {
-                    "id": "oval-cruzado",
-                    "nome": "Oval Cruzado",
+                    "id": "sexta-serpente-do-salto",
+                    "nome": "Serpente do Salto",
                     "autor": "Equipe Autorama",
-                    "svg": "pistas/oval-cruzado.svg",
-                    "board": "desafio-2026W49-5-7c4d6cb5",
+                    "svg": "pistas/sexta-serpente-do-salto.svg",
+                    "board": "desafio-2026W49-5-3f50f26d",
                     "trilho": 1,
-                    "minimo": 4268,
-                    "comprimento": 93.19999694824219,
-                    "ia": 6.269999980926514,
+                    "minimo": 21595,
+                    "comprimento": 473.5,
+                    "ia": 32.45000076293945,
                     "destaques": [
-                        "cruzamento",
-                        "curva em C",
+                        "salto",
                         "inclinada"
                     ]
                 },
@@ -205,7 +204,7 @@
                     "nome": "Parafuso no Cotovelo",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/parafuso-no-cotovelo.svg",
-                    "board": "desafio-2026W49-6-9092944b",
+                    "board": "desafio-2026W49-6-9092944b-z1",
                     "trilho": 1,
                     "minimo": 4404,
                     "comprimento": 97.30000305175781,
@@ -220,11 +219,11 @@
                     "nome": "Duplo Loop",
                     "autor": "Equipe Autorama",
                     "svg": "pistas/duplo-loop.svg",
-                    "board": "desafio-2026W49-7-ba3a5002",
+                    "board": "desafio-2026W49-7-c1f0bc8a-z1",
                     "trilho": 1,
                     "minimo": 3612,
                     "comprimento": 80.30000305175781,
-                    "ia": 5.119999885559082,
+                    "ia": 5.349999904632568,
                     "destaques": [
                         "loop",
                         "inclinada"
@@ -278,7 +277,7 @@
                     "trilho": 1,
                     "minimo": 2727,
                     "comprimento": 59.599998474121097,
-                    "ia": 4.480000019073486,
+                    "ia": 4.519999980926514,
                     "destaques": [
                         "cruzamento",
                         "inclinada"
@@ -301,16 +300,17 @@
                     ]
                 },
                 {
-                    "id": "feijao-veloz",
-                    "nome": "Feijão Veloz",
+                    "id": "sexta-maratona-do-loop",
+                    "nome": "Maratona do Loop",
                     "autor": "Equipe Autorama",
-                    "svg": "pistas/feijao-veloz.svg",
-                    "board": "desafio-2026W50-5-124440ac",
+                    "svg": "pistas/sexta-maratona-do-loop.svg",
+                    "board": "desafio-2026W50-5-aa77e0bc",
                     "trilho": 1,
-                    "minimo": 4550,
-                    "comprimento": 99.4000015258789,
-                    "ia": 6.929999828338623,
+                    "minimo": 21906,
+                    "comprimento": 480.0,
+                    "ia": 32.84000015258789,
                     "destaques": [
+                        "loop",
                         "inclinada"
                     ]
                 },
@@ -397,7 +397,7 @@
                     "trilho": 1,
                     "minimo": 3474,
                     "comprimento": 75.9000015258789,
-                    "ia": 5.820000171661377,
+                    "ia": 6.0,
                     "destaques": [
                         "cruzamento",
                         "ponte",
@@ -420,18 +420,18 @@
                     ]
                 },
                 {
-                    "id": "parafuso-e-funil",
-                    "nome": "Parafuso e Funil",
+                    "id": "sexta-parafuso-sem-fim",
+                    "nome": "Parafuso sem Fim",
                     "autor": "Equipe Autorama",
-                    "svg": "pistas/parafuso-e-funil.svg",
-                    "board": "desafio-2026W51-5-dfeb88c9",
+                    "svg": "pistas/sexta-parafuso-sem-fim.svg",
+                    "board": "desafio-2026W51-5-5db0e473",
                     "trilho": 1,
-                    "minimo": 4666,
-                    "comprimento": 102.9000015258789,
-                    "ia": 7.21999979019165,
+                    "minimo": 22044,
+                    "comprimento": 482.5,
+                    "ia": 33.22999954223633,
                     "destaques": [
                         "parafuso",
-                        "fechada",
+                        "muro",
                         "inclinada"
                     ]
                 },
